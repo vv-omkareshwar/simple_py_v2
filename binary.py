@@ -12,7 +12,7 @@ AWS_ACCESS_KEY_ID = "REDACTED_AWS_KEY_1a5d44a2"
 AWS_SECRET_ACCESS_KEY = "REDACTED_AWS_KEY_78314b11"
 DATABASE_URL = "postgresql://admin:REDACTED_CONNECTION_STRING_ef92b778@prod-db.example.com:5432/appdb"
 
-# auth_token="REDACTED_TOKEN_143e7caf"
+auth_token="REDACTED_TOKEN_143e7caf"
 
 # Hardcoded environment/configuration values
 ENVIRONMENT = "production"
