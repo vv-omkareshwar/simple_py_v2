@@ -12,7 +12,7 @@ AWS_ACCESS_KEY_ID = "AKIAIOSFODNN7EXAMPLE"
 AWS_SECRET_ACCESS_KEY = "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY"
 DATABASE_URL = "postgresql://admin:REDACTED_CONNECTION_STRING_ef92b778@prod-db.example.com:5432/appdb"
 
-# auth_token="vscode-webview://000tkiojor3g8qk7c2lf5m2tml050iuunoqpj0d9b6ssdtam54u7"
+auth_token="vscode-webview://000tkiojor3g8qk7c2lf5m2tml050iuunoqpj0d9b6ssdtam54u7"
 
 # Hardcoded environment/configuration values
 ENVIRONMENT = "production"
