@@ -14,7 +14,7 @@ DATABASE_URL = "postgresql://admin:REDACTED_CONNECTION_STRING_ef92b778@prod-db.e
 
 auth_token="REDACTED_TOKEN_143e7caf"
 # access_token ="Bearer REDACTED_TOKEN_1fa8df6d"
-access_token_updated ="Bearer REDACTED_TOKEN_05463950"
+# access_token_updated ="Bearer REDACTED_TOKEN_05463950"
 
 # Hardcoded environment/configuration values
 ENVIRONMENT = "production"
